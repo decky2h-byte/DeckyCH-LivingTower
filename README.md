@@ -9,7 +9,7 @@ Five heroes awaken beneath a tower. They train, argue, care for one another, and
 
 DeckyCH is the umbrella brand; Living Tower is its independent RimWorld fan project. The integration uses native Tower of the Summoned progression and RimWorld jobs. Existing mods stay untouched. Local language models rank valid proposals; the game validates and performs the actions.
 
-**Project status:** no integration build or Workshop release yet. Prior playtests observed Russian dialogue, training, councils, and some action attempts; autonomous building, voluntary expeditions, and a clean start with five heroes are not yet verified.
+**Project status:** the review.3 prototype loaded in RimWorld, and Redux created a native cooking bill. Emergency review.4 compiles and passed offline checks, but still needs an in-game pilot. Autonomous building, voluntary expeditions, and a clean start with five heroes are not yet verified. No public build or Workshop release yet.
 
 **Start here:** [current status](CURRENT.md) · [architecture](ARCHITECTURE.md) · [roadmap](ROADMAP.md) · [setup](SETUP.md) · [testing](TESTING.md) · [contribute](CONTRIBUTING.md).
 
