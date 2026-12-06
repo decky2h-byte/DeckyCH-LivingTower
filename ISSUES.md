@@ -1,16 +1,17 @@
 # DeckyCH: Living Tower | Initial GitHub backlog
 
-The entries below are issue drafts; these headings are not issue numbers.
+These are the initial work items. Check the linked Issues for live status.
 
-1. **Verify a five-hero native start** — New save; exactly five true Tower heroes, native passives/classes/mastery and no extra colonists after reload; document summon vs enrolment.
-2. **Verify the manual floor-1 loop** — Pin build; record prep, start condition, objective, reward once, return and failure path.
-3. **Observe 30 days of hero autonomy** — Controlled save and checkpoints; separate chat/accepted/completed; log overrides and request usage.
-4. **Build a read-only world snapshot and decision guard** — Save/map scoping, allowlist, strict parsing, freshness, revalidation, safe-off and idempotent recovery.
-5. **Vertical slice: one autonomous bed** — Genuine shortage, in-character discussion, legal candidate, native blueprint, constructed bed; no writes in proposal mode.
-6. **Select research and bounded production** — Respect tech, resources, existing progress and bills; prove result after reload.
-7. **Turn ambitions and relationships into real choices** — Native training or role evidence, a bounded mentor goal, measurable change after loss.
-8. **Form voluntary squads and elect a captain** — Refusal, health and class gates, no empty refuge, native roster readback.
-9. **Run one Tower objective with a deterministic controller** — Consent to exit, native objective, safe recovery, no fabricated or duplicate reward.
-10. **Measure local inference at 5/10/20 heroes** — Baseline vs proposals, actual request rates and latency, no unbounded queue.
-11. **Design multi-squad society** — One owner per pawn/action, veteran/newcomer roles, traditions, rivalries and measured load; after Stage 5.
-12. **Enable Discussions and publish a welcome post** — Suggested categories: Ideas, Questions, Playtest Reports, Announcements; pin bilingual welcome once enabled.
+- [Verify a five-hero native start](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/1)
+- [Verify the manual floor-1 loop](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/2)
+- [Observe 30 days of hero autonomy](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/3)
+- [Build a read-only world snapshot and decision guard](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/4)
+- [Vertical slice: one autonomous bed](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/6)
+- [Select research and bounded production](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/5)
+- [Turn ambitions and relationships into real choices](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/9)
+- [Form voluntary squads and elect a captain](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/7)
+- [Run one Tower objective with a deterministic controller](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/10)
+- [Measure local inference at 5/10/20 heroes](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/11)
+- [Design multi-squad society](https://github.com/decky2h-byte/DeckyCH-LivingTower/issues/12)
+
+[Community discussions and welcome](https://github.com/decky2h-byte/DeckyCH-LivingTower/discussions/8).

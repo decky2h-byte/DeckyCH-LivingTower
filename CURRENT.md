@@ -6,7 +6,7 @@ Project phase: **Birth of the Tower**. Baseline: RimWorld 1.6.4871 rev591, Ideol
 | --- | --- |
 | Dialogue and personality | Playtest observed Russian dialogue, personal ambitions and preferred companions, council voting, and mourning. This is not proof of binding behaviour. |
 | Rest, hauling, training and needs | Observed jobs or action acknowledgements in the test. Not every action was verified through completion, and not all are model-driven. |
-| Five true heroes from a clean start | Not tested end-to-end. Developer setup gave ten Tower heroes plus three original colonists; not an acceptable start. |
+| Five true heroes from a clean start | One ordinary native summon observed. The interface showed three starter seals and 20 in-game gold per additional seal; funding and completing two extra summons before floor 1 is unverified. Developer setup gave ten Tower heroes plus three original colonists; not an acceptable start. |
 | Base construction and research | Source inspection: work on existing plans/project works as a route; placement of new plans and choosing research are integration work. |
 | Squads and floors | Native manual cycle for floor 1 still needs end-to-end evidence. No autonomous consent, deployment, or return verified. |
 | Council reliability | Reproduced malformed and stale outputs on larger councils. One later successful council does not prove reliability. |
