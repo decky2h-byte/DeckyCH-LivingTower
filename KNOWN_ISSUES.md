@@ -1,0 +1,8 @@
+# DeckyCH: Living Tower | Known issues and open questions
+
+- **Starter count:** Dev setup supplied ten native heroes and left three ordinary starters. Three starter seals are described in the tested UI. Verify an exact five-hero native start without a dev shortcut.
+- **Floor count and start mode:** author description says ten; some localized UI says fourteen. Defs 12–14 exist in the supplied package, but the 1.6 startup log noted Invalid floor/timing for the same definitions. This does not establish a broken floor 1. First-floor data mention a start button while another guide suggests automatic start after entry; test observed behaviour on the pinned DLL.
+- **Council parsing and freshness:** larger replies have come back as prose, clipped JSON, invalid actions or stale decisions. One reported 63-second response was discarded; that is not a universal API timeout. Test at 1× first, use strict validation for execution, and isolate narrative traffic.
+- **Overlapping automation:** AutoArm, gear fetching, ExpandActions and vanilla/Colony Mind work can compete. A game log acknowledgment is not equivalent to completion. The earlier AutoArm StatDefOf warning was distinct from Tower configuration warnings.
+- **Survival:** overheating caused a loss in the prior playtest. On a fresh test keep a human-controlled emergency stop and verify temperature/food before measuring routine autonomy.
+- **Research, construction and expeditions:** not implemented by our mod. Public-looking method names found in metadata are not stable interfaces, especially for floor creation, squad assignment and reward claims.

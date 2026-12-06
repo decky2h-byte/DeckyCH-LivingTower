@@ -1,0 +1,14 @@
+# Build products and local configurations
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+*.rws
+*.log
+.env
+.env.*
+Player-prev.log
+ModsConfig.xml
+scratch/
+private/
