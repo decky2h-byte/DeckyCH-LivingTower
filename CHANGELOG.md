@@ -8,4 +8,6 @@
 - Recorded the review.3 playtest: 97/97 C# tests, successful game load, and a native cooking bill created by Redux.
 - Prepared Emergency review.4: corrected the guarded integration signature and expanded diagnostics. Core and interface checks passed offline; the in-game Emergency pilot is pending.
 - Prepared Hero Goals R2 to prevent duplicate native-event claims and Pickle R2 to reject inconsistent test reports. Both passed offline checks only.
-- This is a documentation update. No build or Workshop release was published.
+- Pickle R3 passed two of three Windows in-game smoke scenarios (game ticks and a save/reload round trip). The remaining scenario caught an empty test fixture mod.
+- Pickle R4 adds an inert test definition, separates file-content changes from metadata-only changes without weakening the main-profile check, and keeps each run’s report separate. Offline checks: 49/49. In-game verification is pending.
+- This is a documentation update. It does not publish a new build or Workshop release.
